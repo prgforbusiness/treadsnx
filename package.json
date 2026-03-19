@@ -1,0 +1,31 @@
+{
+  "name": "treadsnx",
+  "version": "1.0.0",
+  "description": "Threads自動運用システム - 6エージェント構成",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "daily": "ts-node src/index.ts --mode daily",
+    "researcher": "ts-node src/index.ts --mode researcher",
+    "analyst": "ts-node src/index.ts --mode analyst",
+    "writer": "ts-node src/index.ts --mode writer",
+    "poster": "ts-node src/index.ts --mode poster",
+    "fetcher": "ts-node src/index.ts --mode fetcher",
+    "supervisor": "ts-node src/index.ts --mode supervisor"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "axios": "^1.7.0",
+    "dayjs": "^1.11.0",
+    "dotenv": "^16.4.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.7.0"
+  }
+}

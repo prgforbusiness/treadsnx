@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/posts/*.json
+data/queue/*.json
+data/research/*.json
+knowledge/accounts/*/
+*.log

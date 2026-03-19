@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "links": [
+    {
+      "id": "sample-1",
+      "name": "サンプル転職サービス",
+      "url": "https://example.com/affiliate-link",
+      "description": "20代〜30代向けの転職支援サービス",
+      "ctaText": "無料で相談してみる"
+    }
+  ],
+  "frequency": 5
+}
